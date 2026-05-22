@@ -1,0 +1,9 @@
+services:
+  mongo42:
+    image: mongo:4.2.18
+    container_name: mongo42
+    ports:
+      - "27017:27017"
+    volumes:
+      - /home/trout/mongo/data:/data/db
+    restart: unless-stopped
